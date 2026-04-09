@@ -78,7 +78,7 @@ export default function StudentsPage({ onLogout }) {
         <div className="mb-5">
           <input
             type="text"
-            placeholder="Search by name..."
+            placeholder="Search by name or email..."
             value={search}
             onChange={(e) => {
               setSearch(e.target.value);
